@@ -1,0 +1,2 @@
+# VA-11-HALL-A-PROTOTYPE-PT_BR
+Uma tradução de fã para a VN VA-11 HALL-A PROTOTYPE
